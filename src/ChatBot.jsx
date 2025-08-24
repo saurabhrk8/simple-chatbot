@@ -2,7 +2,7 @@ import React, { useState } from "react";
 
 export default function ChatBot() {
   const [messages, setMessages] = useState([
-    { sender: "bot", text: "Hello! I am a demo chatbot 🤖" },
+    { sender: "bot", text: "Welcome to Agentic Financial Advisory Solution 🤖" },
   ]);
   const [input, setInput] = useState("");
 
